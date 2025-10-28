@@ -1,0 +1,5 @@
+.my-secret-keys
+.DS_Store
+*.log
+*.zip
+
